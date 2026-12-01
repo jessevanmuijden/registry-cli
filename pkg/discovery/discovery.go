@@ -7,8 +7,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/sirosfoundation/registry-cli/pkg/repoplugin"
 	"gopkg.in/yaml.v3"
+
+	"github.com/sirosfoundation/registry-cli/pkg/repoplugin"
 )
 
 // SourceManifest is the top-level structure of a sources.yaml file.
